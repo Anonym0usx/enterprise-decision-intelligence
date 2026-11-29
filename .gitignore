@@ -12,6 +12,7 @@ __pycache__/
 # Data
 data/raw/*
 data/processed/*
+data/olist_download/
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
