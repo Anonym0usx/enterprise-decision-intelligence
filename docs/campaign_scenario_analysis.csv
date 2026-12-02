@@ -1,0 +1,4 @@
+scenario,targeted_customers,incremental_conversion_rate,incremental_customers,campaign_cost,incremental_revenue,contribution_profit,net_campaign_profit,romi_percentage,break_even_conversion_rate
+Conservative,2000,1.0,20,4000.0,3000.0,900.0,-3100.0,-77.5,4.44
+Expected,2000,2.0,40,4000.0,6000.0,1800.0,-2200.0,-55.0,4.44
+Optimistic,2000,5.0,100,4000.0,15000.0,4500.0,500.0,12.5,4.44
