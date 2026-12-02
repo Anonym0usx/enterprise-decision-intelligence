@@ -1,0 +1,10 @@
+table,total_rows,duplicate_rows,duplicate_percentage,unique_rows
+olist_customers_dataset.csv,99441,0,0.0,99441
+olist_geolocation_dataset.csv,1000163,261831,26.18,738332
+olist_order_items_dataset.csv,112650,0,0.0,112650
+olist_order_payments_dataset.csv,103886,0,0.0,103886
+olist_order_reviews_dataset.csv,99224,0,0.0,99224
+olist_orders_dataset.csv,99441,0,0.0,99441
+olist_products_dataset.csv,32951,0,0.0,32951
+olist_sellers_dataset.csv,3095,0,0.0,3095
+product_category_name_translation.csv,71,0,0.0,71
